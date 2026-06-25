@@ -10,7 +10,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
 Sou estudante de **Engenharia Informática no ISEL** e tenho interesse na área de **desenvolvimento Backend**.
 
@@ -20,8 +20,9 @@ Tenho como objetivo evoluir continuamente através de estudos, prática e desenv
 
 ---
 
-## 🚀 Foco atual
+##  Foco atual
 
+- Programação orientada a objeto
 - Desenvolvimento Backend
 - Lógica de programação
 - APIs e integração entre sistemas
